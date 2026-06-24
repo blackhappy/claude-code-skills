@@ -1,0 +1,29 @@
+# LLM Judge 后端配置
+# backend 可选值：openai | vllm | bairong
+
+backend: vllm   # 当前使用的后端
+
+# ── OpenAI 官方 API ───────────────────────────────────────────────
+openai:
+  base_url: https://api.openai.com/v1
+  api_key: sk-xxx
+  model: gpt-4o
+  temperature: 0.0
+  max_tokens: 1024
+
+# ── 本地 vLLM（OpenAI 兼容接口）────────────────────────────────────
+vllm:
+  base_url: http://localhost:8000/v1
+  api_key: EMPTY           # vLLM 不校验 key，随意填
+  model: qwen3-32b         # 与 vLLM 启动时 --served-model-name 一致
+  temperature: 0.0
+  max_tokens: 1024
+
+# ── 百融（赛博坦）WebSocket API ────────────────────────────────────
+bairong:
+  ws_url: wss://your-bairong-endpoint/openapi/v2/ws/dialog/
+  robot_key: YOUR_ROBOT_KEY
+  robot_token: YOUR_ROBOT_TOKEN
+  username: your.name
+  temperature: 0.1
+  max_tokens: 1024
