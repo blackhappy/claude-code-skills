@@ -2,6 +2,12 @@
 name: industry-research
 description: |
   Deep research skill using the "Horizontal-Vertical Analysis Method" (横纵分析法). Use this skill whenever the user wants to research, analyze, or get a deep-dive report on any product, company, technology concept, or person — including multi-subject comparisons. Triggers include: "帮我调研", "分析一下", "深度报告", "竞品分析", "research", "deep dive", "industry analysis", "tell me about [X] in depth", "compare [X] with [Y]", "对比一下", or any request asking for a comprehensive understanding of one or more subjects. Also trigger when the user asks about market landscape, competitive positioning, or the history and evolution of something. Supports both quick (~2,000 words) and deep (10,000+ words) modes. If in doubt, use this skill — a thorough structured analysis is almost always more useful than an ad-hoc answer for research-type questions.
+license: MIT
+compatibility: Requires web search capability (WebSearch/WebFetch tools). Works with any Agent Skills compatible client that supports web search (Claude Code, VS Code + GitHub Copilot, Cursor, Gemini CLI, etc.).
+allowed-tools: WebSearch WebFetch Read
+metadata:
+  author: blackhappy
+  version: "1.0.0"
 ---
 
 # Industry Research Skill — Horizontal-Vertical Analysis Method

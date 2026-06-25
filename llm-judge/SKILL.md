@@ -1,6 +1,12 @@
 ---
 name: llm-judge
-description: 智能外呼对话质量评审技能。支持多场景可插拔准则库，通过外部 LLM API（vLLM / OpenAI / 百融）执行评分，输出结构化 JSON、可读摘要及分析报告。
+description: 智能外呼对话质量评审技能。支持多场景可插拔准则库，通过外部 LLM API（vLLM / OpenAI ）执行评分，输出结构化 JSON、可读摘要及分析报告。
+license: MIT
+compatibility: Requires Python 3.10+, packages openai/pyyaml/websockets/matplotlib/pandas. Requires a judge LLM backend (local vLLM, OpenAI API, or Bairong WebSocket). Works with Claude Code and other Agent Skills compatible clients.
+allowed-tools: Bash Read
+metadata:
+  author: blackhappy
+  version: "1.0.0"
 ---
 
 # LLM Judge — 智能外呼对话质量评审

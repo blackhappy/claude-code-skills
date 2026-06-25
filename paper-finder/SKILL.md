@@ -1,6 +1,12 @@
 ---
 name: paper-finder
 description: 学术论文精准检索技能。当用户想找高质量论文、做文献调研、将业务/工程问题转化为学术问题时，使用此技能。触发场景：用户说"帮我找论文"、"文献调研"、"这个问题有没有相关论文"、"学术界怎么解决X问题"、"我想找NeurIPS/ICML/ACL相关论文"、"帮我做文献综述"、"找找这方面的研究"等。即使用户只是描述了一个工程/业务问题并想了解学术界现状，也应触发此技能。支持从大白话问题出发，自动翻译为学术检索词，推荐顶会顶刊高质量论文，并给出创新启发。
+license: MIT
+compatibility: Requires web search capability (WebSearch/WebFetch tools). Works with any Agent Skills compatible client that supports web search (Claude Code, VS Code + GitHub Copilot, Cursor, Gemini CLI, etc.).
+allowed-tools: WebSearch WebFetch Read
+metadata:
+  author: blackhappy
+  version: "1.0.0"
 ---
 
 # 论文精准检索技能

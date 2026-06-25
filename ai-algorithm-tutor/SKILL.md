@@ -5,6 +5,11 @@ description: >
   触发场景包括：用户提到"学习算法"、"理解原理"、"手推公式"、"搞懂XXX"、"深入学习Transformer/PPO/XGBoost/DPO/VAE"等。
   也适用于用户希望从零实现算法、做算法对比分析、或为研究方向寻找改进思路时。
   即使用户只是问"帮我学XXX算法"也应触发此技能。支持算法工程师（理解+实现）和研究方向（改进+创新）两类受众。
+license: MIT
+compatibility: Works with any Agent Skills compatible client (Claude Code, VS Code + GitHub Copilot, Cursor, Gemini CLI, OpenAI Codex, Roo Code, etc.). No external tools or APIs required.
+metadata:
+  author: blackhappy
+  version: "1.0.0"
 ---
 
 # AI算法深度学习技能
